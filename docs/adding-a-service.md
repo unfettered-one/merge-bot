@@ -11,4 +11,4 @@ Follow these steps to add a service repo to your merge-bot setup.
 
 - **Preset not found**: the `extends` username is wrong, or your fork was not pushed to GitHub.
 - **No PR**: the token repo scope is missing the service repo, or nothing in the repo is outdated.
-- **Invalid config**: run `npx renovate-config-validator` on the Renovate config.
+- **Invalid config**: run `renovate-config-validator` on the Renovate config. Install it with `brew install renovate`, or run it via `npx -p renovate renovate-config-validator`.
