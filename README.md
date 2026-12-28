@@ -1,5 +1,7 @@
 # merge-bot
 
+A configuration that creates auto PRs as per configured and can be extended as needed.
+
 Shared Renovate setup for all services.
 
 - `default.json` is the shared preset. Service repos extend `github>unfettered-one/merge-bot`.
